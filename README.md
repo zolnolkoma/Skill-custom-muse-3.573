@@ -1,4 +1,4 @@
-# Skill Custom Tezsar
+# Skill Custom Muse
 
 Koleksi 3.573 skill custom open source. Download zip di Release v1.0.0.
 
